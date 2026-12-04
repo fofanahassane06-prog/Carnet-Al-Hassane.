@@ -1,190 +1,563 @@
+
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Al Hassane Fofana | Portfolio</title>
-  <meta name="description" content="Portfolio de Al Hassane Fofana - Alternance en cybersécurité, réseaux informatiques et administration Linux." />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Al Hassane Fofana | Carnet de compétences</title>
+
+  <meta name="description" content="Portfolio et carnet de compétences d'Al Hassane Fofana - Recherche de stage en administration systèmes et réseaux et cybersécurité.">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
+
   <div class="bg-glow glow-1"></div>
   <div class="bg-glow glow-2"></div>
 
+  <!-- MENU DE NAVIGATION -->
+
   <header class="header" id="top">
     <nav class="nav container">
+
       <a href="#top" class="logo">AH<span>.</span></a>
+
       <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu">
         <span></span><span></span><span></span>
       </button>
+
       <div class="nav-links" id="navLinks">
         <a href="#about">À propos</a>
-        <a href="#skills">Compétences</a>
-        <a href="#projects">Projets</a>
-        <a href="#experience">Expériences</a>
         <a href="#education">Formation</a>
-        <a href="#contact">Contact</a>
+        <a href="#experience">Expériences</a>
+        <a href="#projects">Projets</a>
+        <a href="#skills">Compétences</a>
+        <a href="#ambitions">Ambitions</a>
+        <a href="#engagements">Engagements</a>
+        <a href="#contact">CV et contact</a>
       </div>
+
     </nav>
   </header>
 
   <main>
+
+    <!-- ACCUEIL -->
+
     <section class="hero container reveal">
+
       <div class="hero-text">
-        <p class="eyebrow">Disponible en septembre 2026</p>
+
+        <p class="eyebrow">À la recherche d’un stage</p>
+
         <h1>Al Hassane Fofana</h1>
-        <h2>Alternance en <span>Cybersécurité</span>, Réseaux informatiques & Administration Linux</h2>
+
+        <h2>Stage en <span>Administration systèmes et réseaux</span> &amp; Cybersécurité</h2>
+
         <p class="hero-description">
-          Étudiant en cycle ingénieur en sécurité numérique à l’ESAIP à Angers, avec un intérêt marqué pour les réseaux,
-          l’administration système Linux et le support informatique.
+          Étudiant en quatrième année de cycle ingénieur en sécurité numérique à l’ESAIP d’Angers, je souhaite mettre mes connaissances en pratique et contribuer à la fiabilité, à la performance et à la sécurité des infrastructures informatiques.
         </p>
 
         <div class="hero-actions">
           <a href="#contact" class="btn btn-primary">Me contacter</a>
-          <a href="CV_Al_Hassane_Fofana.pdf" class="btn btn-secondary" target="_blank" rel="noopener">Télécharger mon CV</a>
+          <a href="#contact" class="btn btn-secondary">Mon CV</a>
         </div>
 
         <div class="hero-infos">
+
           <div>
             <span>Localisation</span>
             <strong>Angers, France</strong>
           </div>
+
           <div>
             <span>Email</span>
-            <strong><a href="mailto:fofanahassane06@gmail.com">fofanahassane06@gmail.com</a></strong>
+            <strong>
+              <a href="mailto:fofanahassane06@gmail.com">
+                fofanahassane06@gmail.com
+              </a>
+            </strong>
           </div>
+
         </div>
+
       </div>
 
       <div class="hero-card">
+
         <div class="profile-placeholder profile-photo-frame">
           <div class="avatar-ring"></div>
-          <img src="profile.jpeg" alt="Portrait de Al Hassane Fofana" class="profile-photo" />
+          <img src="profile.jpeg" alt="Portrait de Al Hassane Fofana" class="profile-photo">
         </div>
+
         <div class="hero-card-grid">
+
           <article>
             <span>Spécialité</span>
             <strong>Sécurité numérique</strong>
           </article>
+
           <article>
             <span>Langues</span>
             <strong>FR / EN / ES</strong>
           </article>
+
           <article>
             <span>Permis</span>
             <strong>B</strong>
           </article>
+
           <article>
             <span>Objectif</span>
-            <strong>Alternance 2 à 3 ans</strong>
+            <strong>Stage en informatique</strong>
           </article>
+
         </div>
+
       </div>
+
     </section>
 
+    <!-- À PROPOS -->
+
     <section class="section container reveal" id="about">
+
       <div class="section-title">
-        <p>Présentation</p>
-        <h3>À propos</h3>
+        <p>Présentation personnelle</p>
+        <h3>Qui suis-je ?</h3>
       </div>
 
       <div class="about-grid">
-        <div class="glass-card">
-          <p>
-            Je construis mon parcours autour de la cybersécurité, des réseaux informatiques et de l’administration Linux.
-            Mon objectif est d’intégrer une alternance où je pourrai développer mes compétences techniques, contribuer à des projets concrets
-            et évoluer dans un environnement exigeant et stimulant.
-          </p>
-        </div>
 
-        <div class="glass-card qualities">
-          <h4>Points forts</h4>
-          <ul>
-            <li>Travail d’équipe</li>
-            <li>Organisation</li>
-            <li>Créativité</li>
-            <li>Autonomie</li>
-            <li>Communication orale et écrite</li>
-            <li>Esprit d’analyse</li>
-          </ul>
-        </div>
+        <article class="glass-card">
+
+          <h4>Mon parcours</h4>
+
+          <p>
+            Je suis actuellement étudiant en quatrième année de cycle ingénieur en sécurité numérique à l’ESAIP d’Angers.
+          </p>
+
+          <p>
+            Mon parcours en ingénierie digitale et en informatique m’a permis de développer un intérêt particulier pour les réseaux, l’administration des systèmes et la cybersécurité.
+          </p>
+
+          <p>
+            Mes expériences professionnelles et mes projets techniques m’ont permis de relier mes connaissances théoriques aux besoins concrets des utilisateurs et des infrastructures informatiques.
+          </p>
+
+        </article>
+
+        <article class="glass-card">
+
+          <h4>Mon orientation professionnelle</h4>
+
+          <p>
+            Je souhaite approfondir mes compétences en administration systèmes et réseaux, en diagnostic des incidents et en sécurisation des infrastructures.
+          </p>
+
+          <p>
+            Mon objectif est de développer progressivement une posture d’ingénieur capable d’analyser un problème, de proposer une solution adaptée et de vérifier son efficacité.
+          </p>
+
+          <p>
+            Ce carnet de compétences présente mon parcours, mes réalisations, mes acquis et mes perspectives professionnelles.
+          </p>
+
+        </article>
+
       </div>
+
     </section>
 
-    <section class="section container reveal" id="skills">
+    <!-- FORMATION -->
+
+    <section class="section container reveal" id="education">
+
       <div class="section-title">
-        <p>Expertise</p>
-        <h3>Compétences techniques</h3>
+        <p>Parcours académique</p>
+        <h3>Ma formation</h3>
       </div>
 
-      <div class="skills-grid">
+      <div class="education-grid">
+
         <article class="glass-card">
-          <h4>Programmation</h4>
-          <div class="tags">
-            <span>C</span>
-            <span>C++</span>
-            <span>Python</span>
-            <span>MATLAB</span>
-            <span>HTML</span>
-            <span>CSS</span>
-            <span>Java</span>
-            <span>JavaScript</span>
-          </div>
+
+          <span class="edu-year">2025 – Présent</span>
+
+          <h4>ESAIP – École d’ingénieurs, Angers</h4>
+
+          <p>Cycle ingénieur – Sécurité numérique</p>
+
+          <p>
+            Cette formation me permet d’approfondir mes connaissances en informatique, en réseaux, en administration des systèmes et en cybersécurité.
+          </p>
+
+          <p>
+            Elle me permet également de développer une démarche d’analyse et de résolution de problématiques techniques.
+          </p>
+
         </article>
 
         <article class="glass-card">
-          <h4>Systèmes d’exploitation</h4>
-          <div class="tags">
-            <span>Linux (Ubuntu)</span>
-            <span>Linux (Debian)</span>
-            <span>Linux (Kali)</span>
-            <span>Windows</span>
-          </div>
+
+          <span class="edu-year">Février – Juin 2026</span>
+
+          <h4>Lucian Blaga University of Sibiu – Roumanie</h4>
+
+          <p>Mobilité internationale Erasmus+</p>
+
+          <p>
+            Cette expérience internationale m’a confronté à un environnement académique et culturel différent.
+          </p>
+
+          <p>
+            Elle constitue une expérience importante pour le développement de mon autonomie, de mon adaptabilité et de ma communication dans un contexte multiculturel.
+          </p>
+
         </article>
 
         <article class="glass-card">
-          <h4>Réseaux</h4>
+
+          <span class="edu-year">2023 – 2025</span>
+
+          <h4>Université Euromed de Fès – Maroc</h4>
+
+          <p>Classe préparatoire – Ingénierie digitale et intelligence artificielle</p>
+
+          <p>
+            Cette formation m’a permis d’acquérir des bases scientifiques et informatiques nécessaires à la poursuite de mes études en cycle ingénieur.
+          </p>
+
+        </article>
+
+        <article class="glass-card">
+
+          <span class="edu-year">2022 – 2023</span>
+
+          <h4>Université Internationale de Cocody – Côte d’Ivoire</h4>
+
+          <p>BTS Finance, Comptabilité et Gestion des entreprises</p>
+
+        </article>
+
+        <article class="glass-card">
+
+          <span class="edu-year">2021 – 2022</span>
+
+          <h4>Baccalauréat scientifique – Série D</h4>
+
+          <p>Yopougon, Côte d’Ivoire</p>
+
+        </article>
+
+      </div>
+
+    </section>
+
+    <!-- EXPERIENCES PROFESSIONNELLES -->
+
+    <section class="section container reveal" id="experience">
+
+      <div class="section-title">
+        <p>Analyse de mon parcours professionnel</p>
+        <h3>Mes expériences professionnelles</h3>
+      </div>
+
+      <div class="timeline">
+
+        <!-- STAGE ATLAS INFORMATIQUE -->
+
+        <article class="timeline-item glass-card">
+
+          <div class="timeline-date">2024 – 2025</div>
+
+          <h4>Stagiaire Réseaux &amp; Support Informatique</h4>
+
+          <p class="timeline-place">
+            Atlas Informatique – Fès, Maroc
+          </p>
+
+          <h4>Contexte et missions</h4>
+
+          <p>
+            Durant ce stage, j’ai participé à différentes activités liées à la configuration des réseaux et au support informatique.
+          </p>
+
+          <ul class="project-points">
+            <li>Configuration de VLAN sur des équipements Cisco.</li>
+            <li>Adressage IP et routage.</li>
+            <li>Installation et configuration de postes Windows.</li>
+            <li>Diagnostic et dépannage informatique.</li>
+            <li>Contrôle de la conformité du parc informatique et des infrastructures LAN.</li>
+          </ul>
+
+          <h4>Analyse de mon expérience</h4>
+
+          <p>
+            Cette expérience m’a permis de comprendre l’importance de la configuration réseau dans le fonctionnement quotidien d’une entreprise.
+          </p>
+
+          <p>
+            La segmentation du réseau et l’adressage IP ne représentent pas uniquement des opérations techniques. Ils permettent également d’organiser les communications entre les équipements et de répondre aux besoins des différents utilisateurs.
+          </p>
+
+          <p>
+            Les activités de dépannage m’ont amené à comprendre l’importance d’une démarche méthodique pour identifier l’origine d’un dysfonctionnement et rechercher une solution adaptée.
+          </p>
+
+          <h4>Compétences développées</h4>
+
           <div class="tags">
             <span>Configuration réseau</span>
             <span>VLAN</span>
-            <span>Segmentation réseau</span>
-            <span>Inter-VLAN</span>
+            <span>Diagnostic technique</span>
+            <span>Maintenance Windows</span>
+            <span>Rigueur</span>
+            <span>Esprit d’analyse</span>
           </div>
+
+          <h4>Prise de recul et perspectives</h4>
+
+          <p>
+            Cette expérience a renforcé mon intérêt pour l’administration des infrastructures informatiques. Je souhaite désormais approfondir mes compétences en supervision réseau, en documentation technique et en gestion des incidents.
+          </p>
+
         </article>
 
-        <article class="glass-card">
-          <h4>Outils</h4>
+        <!-- STAGE FOUNDARA -->
+
+        <article class="timeline-item glass-card">
+
+          <div class="timeline-date">2023 – 2024</div>
+
+          <h4>Stagiaire Support Informatique</h4>
+
+          <p class="timeline-place">
+            Foundara – Côte d’Ivoire
+          </p>
+
+          <h4>Contexte et missions</h4>
+
+          <p>
+            Ce stage m’a permis de découvrir le fonctionnement du support informatique dans un environnement professionnel.
+          </p>
+
+          <ul class="project-points">
+            <li>Assistance à l’installation et à la configuration de postes informatiques.</li>
+            <li>Participation à l’organisation de données numériques.</li>
+            <li>Support technique de base aux utilisateurs.</li>
+          </ul>
+
+          <h4>Analyse de mon expérience</h4>
+
+          <p>
+            J’ai compris que le support informatique ne se limite pas à la résolution de problèmes techniques. Il nécessite également de comprendre les besoins des utilisateurs et de leur apporter une réponse adaptée.
+          </p>
+
+          <p>
+            L’organisation des données numériques m’a également permis de prendre conscience de l’importance de l’accessibilité et de la structuration de l’information dans une entreprise.
+          </p>
+
+          <h4>Compétences développées</h4>
+
           <div class="tags">
-            <span>Visual Studio Code</span>
-            <span>Code::Blocks</span>
-            <span>Dev-C++</span>
-            <span>Nmap</span>
-            <span>Metasploit</span>
+            <span>Support informatique</span>
+            <span>Configuration de postes</span>
+            <span>Communication</span>
+            <span>Organisation</span>
+            <span>Adaptabilité</span>
           </div>
+
+          <h4>Prise de recul et perspectives</h4>
+
+          <p>
+            Cette première expérience m’a permis de découvrir les exigences du monde professionnel et de mieux comprendre le rôle du support informatique dans le fonctionnement d’une organisation.
+          </p>
+
+          <p>
+            Je souhaite approfondir mes méthodes de diagnostic et développer une approche plus structurée dans le suivi des incidents.
+          </p>
+
         </article>
+
       </div>
+
     </section>
 
+    <!-- PROJETS TECHNIQUES -->
+
     <section class="section container reveal" id="projects">
+
       <div class="section-title">
-        <p>Réalisations</p>
-        <h3>Projets</h3>
+        <p>Réalisations et analyse technique</p>
+        <h3>Mes projets</h3>
       </div>
 
+      <!-- PROJET RESEAU -->
+
       <div class="project-showcase glass-card">
+
         <div class="project-text">
-          <p class="project-label">Projet cybersécurité</p>
-          <h4>Analyse d’un formulaire d’authentification web face aux mots de passe faibles</h4>
+
+          <p class="project-label">Projet réseaux</p>
+
+          <h4>Conception d’une infrastructure réseau d’entreprise multi-VLAN</h4>
+
           <p>
-            Mini projet personnel réalisé dans un environnement local contrôlé pour analyser le fonctionnement
-            d’une attaque par dictionnaire sur un système de connexion web.
+            <strong>Objectif :</strong>
+            Concevoir une infrastructure réseau adaptée aux besoins des différents services d’une entreprise.
           </p>
+
+          <h4>Démarche technique</h4>
+
+          <ul class="project-points">
+            <li>Élaboration d’un plan d’adressage VLSM.</li>
+            <li>Configuration de sept VLAN.</li>
+            <li>Interconnexion de trois routeurs.</li>
+            <li>Mise en place de services DHCP et DNS.</li>
+            <li>Interconnexion WAN vers un fournisseur d’accès.</li>
+            <li>Restriction de l’accès externe pour le VLAN RH.</li>
+            <li>Validation des tests de connectivité.</li>
+          </ul>
+
+          <h4>Analyse et résultats</h4>
+
           <p>
-            L’objectif était de reproduire un scénario de test afin d’observer comment des identifiants faibles
-            peuvent être compromis lorsque des protections adaptées ne sont pas mises en place.
+            Ce projet m’a permis de comprendre l’importance du dimensionnement d’un réseau en fonction des besoins réels de ses utilisateurs.
+          </p>
+
+          <p>
+            L’utilisation du VLSM permet d’optimiser l’attribution des adresses IP, tandis que la segmentation en VLAN facilite l’organisation et la séparation des différents services.
+          </p>
+
+          <p>
+            Les tests de connectivité m’ont permis de vérifier la cohérence des configurations réalisées.
+          </p>
+
+          <h4>Perspectives d’amélioration</h4>
+
+          <p>
+            Approfondir les mécanismes de redondance, la supervision du réseau et la validation des règles de sécurité.
+          </p>
+
+          <div class="tags">
+            <span>Cisco Packet Tracer</span>
+            <span>VLAN</span>
+            <span>VLSM</span>
+            <span>TCP/IP</span>
+            <span>DHCP</span>
+            <span>DNS</span>
+            <span>Routage</span>
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- PROJET SYSTEMES -->
+
+      <div class="project-showcase glass-card">
+
+        <div class="project-text">
+
+          <p class="project-label">Projet systèmes</p>
+
+          <h4>Déploiement d’un serveur multi-services sous Debian</h4>
+
+          <p>
+            <strong>Objectif :</strong>
+            Déployer des services informatiques dans un environnement Linux virtualisé.
+          </p>
+
+          <h4>Démarche technique</h4>
+
+          <ul class="project-points">
+            <li>Déploiement d’un serveur Debian.</li>
+            <li>Configuration d’un serveur DNS avec Bind9.</li>
+            <li>Gestion de machines virtuelles avec VirtualBox.</li>
+            <li>Simulation d’un environnement informatique de production.</li>
+          </ul>
+
+          <h4>Analyse et acquis</h4>
+
+          <p>
+            Ce projet m’a permis de mieux comprendre le rôle des services réseau dans le fonctionnement d’une infrastructure informatique.
+          </p>
+
+          <p>
+            Le DNS facilite l’accès aux ressources par leur nom, tandis que la virtualisation permet de créer des environnements indépendants pour effectuer des tests.
+          </p>
+
+          <p>
+            Cette réalisation m’a permis de relier mes connaissances en administration Linux à des besoins concrets d’infrastructure.
+          </p>
+
+          <h4>Perspectives d’amélioration</h4>
+
+          <p>
+            Approfondir les mécanismes de sauvegarde, de supervision et de disponibilité des services.
+          </p>
+
+          <div class="tags">
+            <span>Linux Debian</span>
+            <span>Bind9</span>
+            <span>DNS</span>
+            <span>VirtualBox</span>
+            <span>Administration système</span>
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- PROJET CYBERSECURITE 1 -->
+
+      <div class="project-showcase glass-card">
+
+        <div class="project-text">
+
+          <p class="project-label">Projet cybersécurité</p>
+
+          <h4>Analyse d’un formulaire d’authentification web</h4>
+
+          <p>
+            <strong>Objectif :</strong>
+            Comprendre les risques associés aux mots de passe faibles et aux systèmes d’authentification insuffisamment protégés.
+          </p>
+
+          <p>
+            Ce projet personnel a été réalisé dans un environnement local et contrôlé.
+          </p>
+
+          <h4>Démarche technique</h4>
+
+          <ul class="project-points">
+            <li>Création d’un environnement de test local.</li>
+            <li>Mise en place d’un formulaire d’authentification web.</li>
+            <li>Observation du comportement du serveur PHP.</li>
+            <li>Simulation contrôlée d’une attaque par dictionnaire.</li>
+            <li>Analyse des risques associés aux identifiants faibles.</li>
+          </ul>
+
+          <h4>Analyse et prise de recul</h4>
+
+          <p>
+            Ce projet m’a permis de comprendre que la sécurité d’un système d’authentification ne repose pas uniquement sur le choix du mot de passe.
+          </p>
+
+          <p>
+            La limitation des tentatives de connexion, l’authentification multifacteur et la robustesse des identifiants constituent des mesures complémentaires pour réduire les risques.
+          </p>
+
+          <h4>Perspectives d’amélioration</h4>
+
+          <p>
+            Tester et comparer l’efficacité de différentes mesures de protection dans un environnement contrôlé.
           </p>
 
           <div class="tags">
@@ -193,238 +566,465 @@
             <span>Crunch</span>
             <span>PHP</span>
             <span>Authentification web</span>
-            <span>Cybersécurité</span>
           </div>
 
-          <ul class="project-points">
-            <li>Création d’un environnement de test local avec une page d’authentification web.</li>
-            <li>Observation du comportement du serveur PHP local pendant les requêtes et connexions.</li>
-            <li>Simulation de tentatives automatisées avec Hydra sur un formulaire d’authentification local.</li>
-            <li>Mise en évidence de l’importance des mots de passe robustes, de la limitation des tentatives et du MFA.</li>
-          </ul>
         </div>
 
         <div class="project-gallery">
-          <img src="projet1.jpeg" alt="Serveur PHP local" />
-          <img src="projet2.jpeg" alt="Logs du serveur web local" />
-          <img src="projet3.jpeg" alt="Test local avec Hydra" />
-          <img src="projet4.jpeg" alt="Génération de dictionnaire avec Crunch" />
+          <img src="projet1.jpeg" alt="Serveur PHP local">
+          <img src="projet2.jpeg" alt="Journaux du serveur web local">
+          <img src="projet3.jpeg" alt="Test local avec Hydra">
+          <img src="projet4.jpeg" alt="Génération de dictionnaire">
         </div>
+
       </div>
 
+      <!-- PROJET CYBERSECURITE 2 -->
+
       <div class="project-showcase glass-card">
+
         <div class="project-text">
+
           <p class="project-label">Projet cybersécurité</p>
-          <h4>Analyse et sécurisation d’un système</h4>
+
+          <h4>Analyse et sécurisation d’un système informatique</h4>
 
           <p>
-            Dans ce projet, j’ai réalisé un laboratoire pratique en cybersécurité afin de comprendre
-            les différentes étapes d’une attaque et les moyens de s’en protéger.
+            <strong>Objectif :</strong>
+            Identifier les vulnérabilités d’un système, comprendre leurs impacts et mettre en place des mesures de protection adaptées.
+          </p>
+
+          <h4>Démarche technique</h4>
+
+          <ul class="project-points">
+            <li>Analyse des ports ouverts et des services actifs avec Nmap.</li>
+            <li>Identification d’une vulnérabilité connue sur un service FTP.</li>
+            <li>Exploitation contrôlée dans un laboratoire de test.</li>
+            <li>Évaluation de l’impact de la compromission du système.</li>
+            <li>Mise en place de règles de filtrage avec iptables.</li>
+            <li>Vérification des mesures de protection par un nouveau scan.</li>
+          </ul>
+
+          <h4>Analyse et résultats</h4>
+
+          <p>
+            Ce projet m’a permis de comprendre la différence entre identifier une vulnérabilité et mesurer son impact réel sur un système.
           </p>
 
           <p>
-            J’ai commencé par analyser une machine cible avec Nmap pour identifier les ports ouverts
-            et les services actifs.
+            La comparaison des résultats avant et après la mise en place des protections permet d’évaluer la réduction de la surface d’exposition du système.
           </p>
 
           <p>
-            Ensuite, j’ai exploité une vulnérabilité connue du service FTP (vsFTPd 2.3.4) à l’aide de
-            Metasploit, ce qui m’a permis d’obtenir un accès root au système.
+            Cependant, le filtrage réseau ne suffit pas à supprimer une vulnérabilité. La mise à jour ou le remplacement du service vulnérable reste nécessaire.
           </p>
 
-          <p>
-            Après la compromission, j’ai effectué une phase de post-exploitation afin d’explorer le système
-            (fichiers, utilisateurs, environnement) et comprendre l’impact réel de l’attaque.
-          </p>
+          <h4>Compétences développées</h4>
 
           <p>
-            Enfin, j’ai mis en place des mesures de sécurisation en utilisant iptables pour bloquer certains
-            ports sensibles et réduire la surface d’attaque. Un nouveau scan a permis de vérifier l’efficacité
-            de ces actions.
-          </p>
-
-          <p>
-            Ce projet m’a permis de mieux comprendre le cycle complet d’une attaque : analyser, exploiter
-            et sécuriser.
+            Analyse de vulnérabilités, compréhension des risques, administration Linux, sécurisation des systèmes et vérification de l’efficacité des mesures de protection.
           </p>
 
           <div class="tags">
             <span>Kali Linux</span>
             <span>Nmap</span>
             <span>Metasploit</span>
-            <span>vsFTPd 2.3.4</span>
-            <span>Post-exploitation</span>
             <span>iptables</span>
             <span>Analyse réseau</span>
             <span>Sécurisation système</span>
           </div>
 
-          <ul class="project-points">
-            <li>Analyse d’une machine cible pour identifier les ports ouverts et les services actifs.</li>
-            <li>Exploitation contrôlée d’une vulnérabilité FTP avec Metasploit.</li>
-            <li>Obtention d’un accès root puis exploration du système compromis.</li>
-            <li>Observation de l’impact réel d’une attaque sur les fichiers, utilisateurs et services.</li>
-            <li>Mise en place de règles iptables pour limiter l’exposition de certains ports.</li>
-            <li>Vérification de l’efficacité des mesures de protection avec un nouveau scan.</li>
-          </ul>
         </div>
 
         <div class="project-gallery">
-          <img src="projet2-nmap.jpeg" alt="Scan Nmap de la machine cible" />
-          <img src="projet2-metasploit.jpeg" alt="Utilisation de Metasploit pour l’exploitation" />
-          <img src="projet2-root.jpeg" alt="Post-exploitation avec accès root sur la machine cible" />
-          <img src="projet2-nmap2.jpeg" alt="Scan après sécurisation du système" />
+          <img src="projet2-nmap.jpeg" alt="Analyse initiale avec Nmap">
+          <img src="projet2-metasploit.jpeg" alt="Test de vulnérabilité en laboratoire">
+          <img src="projet2-root.jpeg" alt="Évaluation de la compromission">
+          <img src="projet2-nmap2.jpeg" alt="Vérification après sécurisation">
         </div>
+
       </div>
+
     </section>
 
-    <section class="section container reveal" id="experience">
+    <!-- COMPETENCES -->
+
+    <section class="section container reveal" id="skills">
+
       <div class="section-title">
-        <p>Parcours</p>
-        <h3>Expériences</h3>
+        <p>Savoir-faire et savoir-être</p>
+        <h3>Mes compétences</h3>
       </div>
 
-      <div class="timeline">
-        <article class="timeline-item glass-card">
-          <div class="timeline-date">2024 – 2025</div>
-          <h4>Projet Réseau – Configuration VLAN</h4>
-          <p class="timeline-place">Projet académique – ESAIP, Fès – Maroc</p>
-          <ul>
-            <li>Conception d’une architecture réseau segmentée.</li>
-            <li>Configuration de VLAN et mise en place du routage inter-VLAN.</li>
-            <li>Analyse du fonctionnement et des performances du réseau.</li>
-          </ul>
+      <div class="skills-grid">
+
+        <article class="glass-card">
+
+          <h4>Compétences techniques – Réseaux</h4>
+
+          <div class="tags">
+            <span>TCP/IP</span>
+            <span>VLAN</span>
+            <span>VLSM</span>
+            <span>LAN/WAN</span>
+            <span>DNS</span>
+            <span>DHCP</span>
+            <span>Routage inter-VLAN</span>
+            <span>Cisco</span>
+          </div>
+
+          <p>
+            Compétences mobilisées lors de mon stage chez Atlas Informatique et de mon projet de conception d’une infrastructure réseau multi-VLAN.
+          </p>
+
         </article>
 
-        <article class="timeline-item glass-card">
-          <div class="timeline-date">2023 – 2024</div>
-          <h4>Stagiaire Réseaux & Support Informatique</h4>
-          <p class="timeline-place">Foundara, Côte d’Ivoire</p>
-          <ul>
-            <li>Participation à la configuration de réseaux informatiques simples.</li>
-            <li>Installation et maintenance de logiciels et d’équipements informatiques.</li>
-            <li>Assistance à la résolution de problèmes techniques utilisateurs.</li>
-            <li>Vérification du bon fonctionnement des postes et du réseau local.</li>
-          </ul>
+        <article class="glass-card">
+
+          <h4>Compétences techniques – Systèmes</h4>
+
+          <div class="tags">
+            <span>Windows</span>
+            <span>Ubuntu</span>
+            <span>Debian</span>
+            <span>Kali Linux</span>
+            <span>VirtualBox</span>
+            <span>Notions Windows Server</span>
+            <span>Notions Active Directory</span>
+          </div>
+
+          <p>
+            Compétences développées à travers mes formations, mes stages et mes projets d’administration de serveurs.
+          </p>
+
         </article>
 
-        <article class="timeline-item glass-card">
-          <div class="timeline-date">2023 – 2024</div>
-          <h4>Stagiaire Support Informatique</h4>
-          <p class="timeline-place">Foundara, Côte d’Ivoire</p>
-          <ul>
-            <li>Assistance dans l’installation et la configuration de postes informatiques.</li>
-            <li>Participation à la gestion et à l’organisation de données numériques.</li>
-            <li>Découverte du fonctionnement des systèmes informatiques en entreprise.</li>
-            <li>Support technique de base aux utilisateurs.</li>
-          </ul>
+        <article class="glass-card">
+
+          <h4>Compétences techniques – Cybersécurité</h4>
+
+          <div class="tags">
+            <span>Analyse de vulnérabilités</span>
+            <span>Nmap</span>
+            <span>Metasploit</span>
+            <span>iptables</span>
+            <span>Wireshark</span>
+            <span>Durcissement système</span>
+          </div>
+
+          <p>
+            Mes projets de cybersécurité m’ont permis de développer une démarche d’identification, d’analyse et de réduction des risques dans des environnements contrôlés.
+          </p>
+
         </article>
+
+        <article class="glass-card">
+
+          <h4>Compétences techniques – Programmation</h4>
+
+          <div class="tags">
+            <span>Python</span>
+            <span>C</span>
+            <span>C++</span>
+            <span>Java</span>
+            <span>JavaScript</span>
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>MATLAB</span>
+          </div>
+
+          <p>
+            Connaissances acquises au cours de mes formations et de mes travaux pratiques en informatique.
+          </p>
+
+        </article>
+
+        <article class="glass-card">
+
+          <h4>Compétences comportementales</h4>
+
+          <p>
+            <strong>Rigueur :</strong>
+            La configuration des équipements réseau et la validation des tests nécessitent une attention particulière aux détails.
+          </p>
+
+          <p>
+            <strong>Esprit d’analyse :</strong>
+            Mobilisé lors du diagnostic des dysfonctionnements et de l’analyse des vulnérabilités.
+          </p>
+
+          <p>
+            <strong>Adaptabilité :</strong>
+            Mon parcours académique et professionnel dans plusieurs pays m’a confronté à différents environnements de travail et d’apprentissage.
+          </p>
+
+          <p>
+            <strong>Autonomie :</strong>
+            Compétence que je développe progressivement à travers mes projets techniques et mes apprentissages.
+          </p>
+
+        </article>
+
+        <article class="glass-card">
+
+          <h4>Compétences transversales</h4>
+
+          <p>
+            <strong>Communication :</strong>
+            Mobilisée lors de mes activités de support informatique et d’assistance aux utilisateurs.
+          </p>
+
+          <p>
+            <strong>Résolution de problèmes :</strong>
+            Développée à travers le diagnostic technique, les configurations réseau et la recherche de solutions informatiques.
+          </p>
+
+          <p>
+            <strong>Organisation :</strong>
+            Mobilisée dans la gestion des données numériques et la structuration de mes projets techniques.
+          </p>
+
+        </article>
+
       </div>
+
     </section>
 
-    <section class="section container reveal" id="education">
+    <!-- AMBITIONS -->
+
+    <section class="section container reveal" id="ambitions">
+
       <div class="section-title">
-        <p>Études</p>
-        <h3>Formation</h3>
+        <p>Mon projet professionnel</p>
+        <h3>Mes ambitions</h3>
       </div>
 
       <div class="education-grid">
+
         <article class="glass-card">
-          <span class="edu-year">2025 – présent</span>
-          <h4>ESAIP – École d’ingénieurs, Angers</h4>
-          <p>Cycle ingénieur – Sécurité numérique</p>
+
+          <h4>À court terme</h4>
+
+          <p>
+            Mon objectif est d’effectuer un stage en administration systèmes et réseaux, en support informatique ou en cybersécurité.
+          </p>
+
+          <p>
+            Je souhaite mettre en pratique mes connaissances, renforcer mes compétences techniques et découvrir les exigences opérationnelles d’une équipe informatique.
+          </p>
+
         </article>
 
         <article class="glass-card">
-          <span class="edu-year">2023 – 2025</span>
-          <h4>Université Euromed de Fès, Maroc</h4>
-          <p>Classe préparatoire – Ingénierie digitale & Intelligence artificielle</p>
+
+          <h4>À moyen terme</h4>
+
+          <p>
+            Je souhaite obtenir mon diplôme d’ingénieur et poursuivre le développement de mes compétences en administration et sécurisation des infrastructures informatiques.
+          </p>
+
+          <p>
+            Je souhaite également approfondir mes connaissances en supervision, virtualisation et gestion des incidents.
+          </p>
+
         </article>
 
         <article class="glass-card">
-          <span class="edu-year">2022 – 2023</span>
-          <h4>Université Internationale de Cocody – Côte d’Ivoire</h4>
-          <p>BTS Finance, Comptabilité et Gestion des entreprises</p>
+
+          <h4>À long terme</h4>
+
+          <p>
+            Mon ambition est d’évoluer vers un poste d’ingénieur systèmes et réseaux, en intégrant les enjeux de cybersécurité, de disponibilité et de fiabilité des infrastructures.
+          </p>
+
+          <p>
+            Je souhaite être capable de concevoir, d’administrer et d’améliorer des solutions informatiques adaptées aux besoins des organisations.
+          </p>
+
         </article>
 
-        <article class="glass-card">
-          <span class="edu-year">2021 – 2022</span>
-          <h4>Baccalauréat scientifique – Série D</h4>
-          <p>Yopougon, Côte d’Ivoire</p>
-        </article>
       </div>
+
     </section>
 
+    <!-- ENGAGEMENTS BENEVOLES -->
+
+    <section class="section container reveal" id="engagements">
+
+      <div class="section-title">
+        <p>Engagement personnel et vie associative</p>
+        <h3>Mes engagements bénévoles</h3>
+      </div>
+
+      <div class="glass-card">
+
+        <p>
+          Rubrique en cours de rédaction.
+        </p>
+
+      </div>
+
+    </section>
+
+    <!-- LANGUES ET CENTRES D'INTERET -->
+
     <section class="section container reveal">
+
       <div class="double-grid">
+
         <article class="glass-card">
+
           <div class="section-title small">
             <p>Communication</p>
             <h3>Langues</h3>
           </div>
+
           <div class="language-list">
-            <div><span>Français</span><strong>Langue maternelle</strong></div>
-            <div><span>Anglais</span><strong>Niveau intermédiaire</strong></div>
-            <div><span>Espagnol</span><strong>Niveau débutant</strong></div>
+
+            <div>
+              <span>Français</span>
+              <strong>Langue maternelle</strong>
+            </div>
+
+            <div>
+              <span>Anglais</span>
+              <strong>Niveau B2</strong>
+            </div>
+
+            <div>
+              <span>Espagnol</span>
+              <strong>Niveau débutant</strong>
+            </div>
+
           </div>
+
         </article>
 
         <article class="glass-card">
+
           <div class="section-title small">
-            <p>Personnel</p>
+            <p>Découvrir ma personnalité</p>
             <h3>Centres d’intérêt</h3>
           </div>
+
           <div class="tags">
             <span>Football</span>
             <span>Lecture</span>
             <span>Animés</span>
             <span>Cuisine</span>
           </div>
+
         </article>
+
       </div>
+
     </section>
 
+    <!-- CV ET CONTACT -->
+
     <section class="section container reveal" id="contact">
+
       <div class="contact-card glass-card">
+
         <div>
-          <p class="contact-label">Contact</p>
+
+          <p class="contact-label">Opportunités professionnelles</p>
+
           <h3>Construisons quelque chose de solide ensemble.</h3>
+
           <p>
-            Je recherche une alternance en cybersécurité, réseaux informatiques ou administration Linux à partir de septembre 2026.
+            Je recherche actuellement un stage en administration systèmes et réseaux, en support informatique ou en cybersécurité.
           </p>
+
+          <p>
+            Je suis disponible pour échanger sur vos besoins et les missions que vous pourriez me proposer.
+          </p>
+
         </div>
 
         <div class="contact-actions">
-          <a class="btn btn-primary" href="mailto:fofanahassane06@gmail.com">Envoyer un email</a>
-          <a class="btn btn-secondary" href="CV_Al_Hassane_Fofana.pdf" target="_blank" rel="noopener">Télécharger mon CV</a>
-          <a class="btn btn-secondary" href="tel:+33745940459">Appeler</a>
+
+          <a class="btn btn-primary" href="mailto:fofanahassane06@gmail.com">
+            Envoyer un email
+          </a>
+
+          <a class="btn btn-secondary" href="#contact">
+            CV stage – bientôt disponible
+          </a>
+
+          <a class="btn btn-secondary" href="tel:+33745940459">
+            Appeler
+          </a>
+
+          <a class="btn btn-secondary" href="https://www.linkedin.com/in/al-hassane-fofana" target="_blank" rel="noopener">
+            LinkedIn
+          </a>
+
         </div>
 
         <div class="hero-infos contact-infos">
+
           <div>
+
             <span>Email</span>
-            <strong><a href="mailto:fofanahassane06@gmail.com">fofanahassane06@gmail.com</a></strong>
+
+            <strong>
+              <a href="mailto:fofanahassane06@gmail.com">
+                fofanahassane06@gmail.com
+              </a>
+            </strong>
+
           </div>
+
           <div>
+
             <span>Téléphone</span>
-            <strong><a href="tel:+33745940459">+33 7 45 94 04 59</a></strong>
+
+            <strong>
+              <a href="tel:+33745940459">
+                +33 7 45 94 04 59
+              </a>
+            </strong>
+
           </div>
+
           <div>
+
             <span>GitHub</span>
-            <strong><a href="https://github.com/fofanahassane06-prog" target="_blank" rel="noopener">github.com/fofanahassane06-prog</a></strong>
+
+            <strong>
+              <a href="https://github.com/fofanahassane06-prog" target="_blank" rel="noopener">
+                Mon profil GitHub
+              </a>
+            </strong>
+
           </div>
+
         </div>
+
       </div>
+
     </section>
+
   </main>
 
+  <!-- PIED DE PAGE -->
+
   <footer class="footer">
+
     <div class="container footer-content">
-      <p>© <span id="year"></span> Al Hassane Fofana. Portfolio personnel.</p>
+
+      <p>
+        © <span id="year"></span> Al Hassane Fofana – Carnet de compétences ING4.
+      </p>
+
       <a href="#top">Retour en haut ↑</a>
+
     </div>
+
   </footer>
 
   <script src="script.js"></script>
+
 </body>
 </html>
