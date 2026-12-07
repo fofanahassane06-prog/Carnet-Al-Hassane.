@@ -1,3 +1,4 @@
+
 :root {
   --bg: #07111f;
   --bg-soft: #0c1730;
@@ -130,12 +131,12 @@ body {
 }
 
 .hero {
-  min-height: calc(100vh - 78px);
+  min-height: auto;
   display: grid;
   grid-template-columns: 1.1fr 0.9fr;
   align-items: center;
   gap: 2rem;
-  padding: 4rem 0 3rem;
+  padding: 3rem 0 2rem;
 }
 
 .eyebrow,
@@ -311,8 +312,15 @@ body {
   margin-top: 0.35rem;
 }
 
+/* SECTIONS */
+
 .section {
-  padding: 1.5rem 0 4rem;
+  padding: 1.5rem 0;
+  scroll-margin-top: 90px;
+}
+
+section:empty {
+  display: none;
 }
 
 .section-title {
@@ -397,6 +405,7 @@ body {
 }
 
 /* PROJETS */
+
 .project-showcase {
   display: grid;
   grid-template-columns: 1.05fr 0.95fr;
@@ -446,6 +455,7 @@ body {
 }
 
 /* CONTACT */
+
 .contact-card {
   display: flex;
   flex-direction: column;
@@ -476,16 +486,17 @@ body {
   flex-wrap: wrap;
 }
 
-.reveal {
-  opacity: 0;
-  transform: translateY(26px);
-  transition: opacity 0.65s ease, transform 0.65s ease;
+/* CORRECTION DU PROBLEME D'AFFICHAGE */
+
+.reveal,
+.reveal.visible {
+  opacity: 1 !important;
+  transform: none !important;
+  visibility: visible !important;
+  transition: none !important;
 }
 
-.reveal.visible {
-  opacity: 1;
-  transform: translateY(0);
-}
+/* RESPONSIVE */
 
 @media (max-width: 980px) {
   .hero,
@@ -499,6 +510,7 @@ body {
 
   .hero {
     padding-top: 2rem;
+    min-height: auto;
   }
 
   .contact-card {
